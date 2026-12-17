@@ -1,0 +1,93 @@
+/* ASL Vocabulary Chart */
+
+.asl-chart,
+.alphabet-section {
+    background-color: #e4f3fc;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.asl-chart h2,
+.alphabet-section h2 {
+    color: #163b65;
+    margin-bottom: 10px;
+}
+
+.chart-intro {
+    margin-bottom: 25px;
+}
+
+.asl-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.asl-card {
+    background-color: white;
+    padding: 12px;
+    border: 2px solid #b7d7eb;
+    border-radius: 10px;
+}
+
+.sign-image {
+    min-height: 100px;
+    background-color: #f4f8fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #52718c;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.asl-card h3 {
+    color: #163b65;
+    margin: 5px 0;
+}
+
+.alphabet-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.alphabet-grid div {
+    background-color: white;
+    border: 1px solid #b7d7eb;
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #163b65;
+}
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+    .asl-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .alphabet-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+    .asl-chart,
+    .alphabet-section {
+        padding: 15px;
+    }
+
+    .asl-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .alphabet-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
